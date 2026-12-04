@@ -106,26 +106,48 @@ My primary interests lie in understanding security from both technical and strat
 </div>
 
 ---
-🧰 Toolbox
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,mongodb,python,azure,github,figma,vscode,linux" />
-</p>
+## BEYOND THE CODE
+
+I don't believe a career is built only by learning technologies.
+
+It's also built by:
+
+- Showing up when nobody is watching.
+- Sharing knowledge instead of keeping it to yourself.
+- Learning from failures and experimenting with unfamiliar ideas.
+- Building meaningful connections across the technology ecosystem.
+- Creating opportunities for people who are just getting started.
+
+I'm always interested in conversations around cybersecurity, Microsoft technologies, community building, mentorship, and emerging technology.
+
 ---
 
-📣 Let's Connect!
-📩 And if you’re reading this — I’m here for you.
-→ 𝐃𝐌 me for collaborations or mentorship
-→ Follow for cybersecurity, cloud, and certification insights
-Because honestly,
-you 𝐝𝐨𝐧’𝐭 have to 𝐥𝐞𝐚𝐫𝐧 everything the 𝐡𝐚𝐫𝐝 𝐰𝐚𝐲.
-<p align="center"> 
-  <!-- <a href=""><img src="https://img.icons8.com/bubbles/50/000000/web.png" alt="Website"/></a> -->
-	<a href="mailto:shahzalrehman0302@gmail.com"><img src="https://img.icons8.com/bubbles/50/000000/gmail.png" title='Gmail' alt="Gmail"/></a>
-	<a href="https://github.com/shahzal-rehman"><img src="https://img.icons8.com/bubbles/50/000000/github.png" title='GitHub' alt="GitHub"/></a>
-	<a href="https://www.linkedin.com/in/shahzal"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" title='LinkedIn' alt="LinkedIn"/></a>
-	<!--<a href="https://youtube.com/@shahzalrehman"><img src="https://img.icons8.com/bubbles/50/000000/youtube.png" alt="Youtube"/></a> -->
-</p>
----
+## LET'S CONNECT
+
 <div align="center">
-Made with ❤️ by Shahzal-Rehman | Powered by ⚙️ Futuristic Vision
+
+**Have an idea, an opportunity, or simply a question?**
+
+My inbox is open.
+
+<a href="https://www.linkedin.com/in/shahzal">
+<img src="https://img.shields.io/badge/LinkedIn-Follow_My_Journey-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:shahzalrehman0302@gmail.com">
+<img src="https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Shahzal-Rehman">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<br/><br/>
+
+### "Don't just build a career. Build something that creates opportunities for others."
+
+**SHAHZAL REHMAN**
+
+*Cybersecurity | Microsoft Communities | Lifelong Learning*
+
 </div>
