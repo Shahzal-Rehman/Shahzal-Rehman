@@ -40,14 +40,40 @@
 
 My involvement with Microsoft communities has been one of the most meaningful parts of my journey.
 
-| Community / Program | Recognition / Role |
-|---|---|
-| Microsoft Worldwide Learning Communities | NextGen Higher Education |
-| Microsoft Student Ambassadors | Senior Ambassador |
-| Microsoft Security Advisors | Level 3 |
-| Threat Protection Advisors | XDR & SIEM |
-| Microsoft Entra Advisors | Security Community |
-| Microsoft Elevate for Educators | Educator Expert 2026–2027 |
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">Community / Program</th>
+      <th align="center">Recognition / Role</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">Microsoft Worldwide Learning Communities</td>
+      <td align="center">NextGen Higher Education</td>
+    </tr>
+    <tr>
+      <td align="center">Microsoft Student Ambassadors</td>
+      <td align="center">Senior Ambassador</td>
+    </tr>
+    <tr>
+      <td align="center">Microsoft Security Advisors</td>
+      <td align="center">Level 3</td>
+    </tr>
+    <tr>
+      <td align="center">Threat Protection Advisors</td>
+      <td align="center">XDR & SIEM</td>
+    </tr>
+    <tr>
+      <td align="center">Microsoft Entra Advisors</td>
+      <td align="center">Security Community</td>
+    </tr>
+    <tr>
+      <td align="center">Microsoft Elevate for Educators</td>
+      <td align="center">Educator Expert 2026–2027</td>
+    </tr>
+  </tbody>
+</table>
 
 Beyond the titles, I value the opportunity to contribute, exchange knowledge, support fellow learners, and help people discover opportunities they might otherwise miss.
 
@@ -71,15 +97,44 @@ Some areas where I contribute:
 
 My primary interests lie in understanding security from both technical and strategic perspectives.
 
-| Domain | Areas of Interest |
-|---|---|
-| Security Operations | Microsoft Sentinel, SIEM, XDR |
-| Identity Security | Microsoft Entra, Identity Protection |
-| Threat Intelligence | Threat Analysis, Threat Protection |
-| Cloud Security | Microsoft Azure, Cloud Governance |
-| Security Governance | GRC, Risk Management, Compliance |
-| Modern Security | Zero Trust, AI Security |
-| Emerging Technology | Post-Quantum Cryptography |
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">Domain</th>
+      <th align="center">Areas of Interest</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">Security Operations</td>
+      <td align="center">Microsoft Sentinel, SIEM, XDR</td>
+    </tr>
+    <tr>
+      <td align="center">Identity Security</td>
+      <td align="center">Microsoft Entra, Identity Protection</td>
+    </tr>
+    <tr>
+      <td align="center">Threat Intelligence</td>
+      <td align="center">Threat Analysis, Threat Protection</td>
+    </tr>
+    <tr>
+      <td align="center">Cloud Security</td>
+      <td align="center">Microsoft Azure, Cloud Governance</td>
+    </tr>
+    <tr>
+      <td align="center">Security Governance</td>
+      <td align="center">GRC, Risk Management, Compliance</td>
+    </tr>
+    <tr>
+      <td align="center">Modern Security</td>
+      <td align="center">Zero Trust, AI Security</td>
+    </tr>
+    <tr>
+      <td align="center">Emerging Technology</td>
+      <td align="center">Post-Quantum Cryptography</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Current Learning Focus
 
