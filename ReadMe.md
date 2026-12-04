@@ -1,221 +1,343 @@
 
-<!--
-  Shahzal Rehman | GitHub Profile README
-  GitHub: Shahzal-Rehman
--->
+<!-- =====================================================
+     SHZL / 04 — PERSONAL DIGITAL IDENTITY
+     Shahzal Rehman | GitHub Profile README
+     ===================================================== -->
 
 <div align="center">
 
-# SHAHZAL REHMAN
-
-### Cybersecurity • Technology • Community Leadership
-
-**Building my own path at the intersection of cybersecurity, technology and people.**
-
-<a href="https://www.linkedin.com/in/shahzal">
-  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/Shahzal-Rehman">
-  <img src="https://img.shields.io/badge/GITHUB-EXPLORE-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="mailto:shahzalrehman0302@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-LET'S_TALK-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=B7FF38" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Shahzal-Rehman&style=flat-square&color=blueviolet&label=PROFILE+VIEWS"/>
+<sub>INDEPENDENT THINKING &nbsp; / &nbsp; GLOBAL COMMUNITIES &nbsp; / &nbsp; CYBERSECURITY</sub>
+
+<br/><br/>
+
+# <span style="color:#B7FF38;">SHZL</span>
+
+### SHAHZAL REHMAN
+
+**THINK DIFFERENT. BUILD WITH PURPOSE. CREATE IMPACT.**
+
+<br/>
+
+[LINKEDIN](https://www.linkedin.com/in/shahzal) &nbsp; / &nbsp;
+[GITHUB](https://github.com/Shahzal-Rehman) &nbsp; / &nbsp;
+[EMAIL](mailto:shahzalrehman0302@gmail.com)
+
+<br/>
+
+<img src="https://img.shields.io/badge/BASED_IN-PAKISTAN-B7FF38?style=flat-square&labelColor=101010&color=B7FF38" />
+<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-B7FF38?style=flat-square&labelColor=101010&color=B7FF38" />
+<img src="https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-B7FF38?style=flat-square&labelColor=101010&color=B7FF38" />
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=B7FF38" />
 
 </div>
 
+<br/>
+
+<table width="100%">
+<tr>
+<td width="65%" valign="top">
+
+<sub>01 / THE PERSON BEHIND THE PROFILE</sub>
+
+## Not here to follow the blueprint.
+
+I'm **Shahzal Rehman** — a Cyber Security undergraduate, Microsoft community leader, and technology enthusiast.
+
+My journey sits at the intersection of cybersecurity, emerging technology, and people.
+
+I explore security. I experiment with technology. I build communities. And I believe the greatest impact comes when knowledge moves beyond the individual.
+
+My long-term direction is clear:
+
+**To become a Chief Information Security Officer and contribute to how organizations approach security, trust, and digital transformation.**
+
+</td>
+<td width="35%" valign="middle" align="center">
+
+<img src="https://img.shields.io/badge/IDENTITY-SHZL-B7FF38?style=for-the-badge&labelColor=101010" />
+
+<br/><br/>
+
+<sub>01</sub>
+
+**CYBERSECURITY**
+
+<br/>
+
+<sub>02</sub>
+
+**COMMUNITY**
+
+<br/>
+
+<sub>03</sub>
+
+**LEADERSHIP**
+
+<br/>
+
+<sub>04</sub>
+
+**VISION**
+
+</td>
+</tr>
+</table>
+
 ---
-
-## WHO AM I?
-
-I'm **Shahzal Rehman**, a Cyber Security undergraduate, technology community builder, and Microsoft community leader.
-
-My journey started with curiosity about technology. Over time, that curiosity evolved into something bigger: contributing to global communities, mentoring aspiring technologists, exploring cybersecurity, and building things that challenge what I know.
-
-Today, my work revolves around three things:
-
-- **Cybersecurity:** Exploring enterprise security, threat protection, cloud security, and governance.
-- **Community:** Helping learners navigate technology, certifications, opportunities, and professional growth.
-- **Building:** Experimenting with software, AI, and security-focused projects.
-
-My long-term ambition?
-
-To grow into a **Chief Information Security Officer (CISO)** and help shape how organizations approach security, trust, and technology.
-
----
-
-## THE MICROSOFT JOURNEY
 
 <div align="center">
 
-### Microsoft Ecosystem
+<sub>02 / THE MICROSOFT ECOSYSTEM</sub>
+
+# Beyond the title. Into the community.
+
+*Learning, contributing, mentoring, and growing alongside a global technology ecosystem.*
 
 </div>
 
-My involvement with Microsoft communities has been one of the most meaningful parts of my journey.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-| Community / Program | Recognition / Role |
-|---|---|
-| Microsoft Worldwide Learning Communities | NextGen Higher Education |
-| Microsoft Student Ambassadors | Senior Ambassador |
-| Microsoft Security Advisors | Level 3 |
-| Threat Protection Advisors | XDR & SIEM |
-| Microsoft Entra Advisors | Security Community |
-| Microsoft Elevate for Educators | Educator Expert 2026–2027 |
+### MICROSOFT / WORLDWIDE LEARNING
 
-Beyond the titles, I value the opportunity to contribute, exchange knowledge, support fellow learners, and help people discover opportunities they might otherwise miss.
+**NextGen Higher Education**
 
-### Community & Mentorship
+Contributing to learning communities and the wider Microsoft education ecosystem.
 
-I believe technology communities become meaningful when people help each other grow.
+</td>
+<td width="50%" valign="top">
 
-Some areas where I contribute:
+### MICROSOFT / STUDENT AMBASSADORS
 
-- Supporting and mentoring aspiring Microsoft Student Ambassadors.
-- Helping students navigate program updates, resources, and opportunities.
-- Building communities where learners can ask questions and collaborate.
-- Sharing Microsoft Learn resources and certification guidance.
-- Connecting people with learning opportunities and technical communities.
+**Senior Ambassador**
 
-**My philosophy: Leadership isn't just about reaching the next level. It's about helping someone else get there too.**
+Supporting learners, mentoring ambassadors, and contributing to a global student community.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### MICROSOFT / SECURITY ADVISORS
+
+**Level 3 · XDR & SIEM**
+
+Engaging with threat protection, security operations, and Microsoft's security ecosystem.
+
+</td>
+<td width="50%" valign="top">
+
+### MICROSOFT / ELEVATE
+
+**Educator Expert · 2026–2027**
+
+Recognized as part of the Microsoft Elevate Educator Expert community.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<sub>COMMUNITY IS NOT A TITLE. IT'S WHAT YOU CONTRIBUTE.</sub>
 
 ---
 
-## CYBERSECURITY INTERESTS
+<div align="center">
 
-My primary interests lie in understanding security from both technical and strategic perspectives.
+<sub>03 / SECURITY & TECHNOLOGY</sub>
 
-| Domain | Areas of Interest |
-|---|---|
-| Security Operations | Microsoft Sentinel, SIEM, XDR |
-| Identity Security | Microsoft Entra, Identity Protection |
-| Threat Intelligence | Threat Analysis, Threat Protection |
-| Cloud Security | Microsoft Azure, Cloud Governance |
-| Security Governance | GRC, Risk Management, Compliance |
-| Modern Security | Zero Trust, AI Security |
-| Emerging Technology | Post-Quantum Cryptography |
+# The areas I explore.
 
-### Current Learning Focus
+**Understanding security from the technical layer to the organizational level.**
 
-- Microsoft Security ecosystem
-- Kubernetes & Cloud-Native Security
+</div>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
+
+### 01 / OPERATIONS
+
+- Microsoft XDR
+- SIEM
+- Threat Protection
+- Security Monitoring
+
+</td>
+<td width="33%" valign="top">
+
+### 02 / INFRASTRUCTURE
+
+- Microsoft Azure
+- Kubernetes
 - DevSecOps
-- Threat Intelligence
-- Cybersecurity Governance
-- AI and Post-Quantum Security
+- Cloud Security
 
----
+</td>
+<td width="33%" valign="top">
 
-## THINGS I'M BUILDING
+### 03 / STRATEGY
 
-I enjoy experimenting with ideas that combine software engineering, security, and emerging technology.
+- Governance
+- Risk Management
+- Compliance
+- Zero Trust
 
-### Selected Explorations
-
-**01 — Project NAIRA**
-
-An exploration into local AI models, fine-tuning, model identity, and running language models on consumer hardware.
-
-**02 — Quantum Vault Ultimate**
-
-A post-quantum cryptography project exploring modern cryptographic algorithms and secure file protection.
-
-**03 — SecureURL**
-
-A Python OOP-based project focused on URL detection and basic security-oriented file handling.
-
-*These are ongoing explorations and learning projects, not claims of production deployment.*
-
----
-
-## TECHNOLOGY STACK
-
-### Languages & Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs"/>
-</p>
-
-### Cloud, Security & Infrastructure
-
-<p>
-<img src="https://skillicons.dev/icons?i=azure,linux,docker,kubernetes,git,github"/>
-</p>
-
-### Tools & Environment
-
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,figma,mongodb,postman"/>
-</p>
-
----
-
-## GITHUB ACTIVITY
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shahzal-Rehman&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahzal-Rehman&layout=compact&theme=transparent&hide_border=true" />
+</td>
+</tr>
+</table>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Shahzal-Rehman&theme=transparent&hide_border=true" />
+**CURRENT EXPLORATIONS**
+
+`Microsoft Entra` &nbsp; `Threat Intelligence` &nbsp; `AI` &nbsp; `Post-Quantum Cryptography`
+
+---
+
+<div align="center">
+
+<sub>04 / SELECTED EXPERIMENTS</sub>
+
+# Ideas into implementations.
+
+*Not everything starts as a product. Some things start with a question.*
+
+</div>
+
+<table width="100%">
+<tr>
+<td width="12%" align="center">
+
+**01**
+
+</td>
+<td width="88%">
+
+### PROJECT NAIRA
+
+`LOCAL AI` / `MODEL EXPERIMENTATION`
+
+Exploring fine-tuned language models, local inference, model identity, and making AI experimentation work on consumer hardware.
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+**02**
+
+</td>
+<td>
+
+### QUANTUM VAULT ULTIMATE
+
+`POST-QUANTUM CRYPTOGRAPHY` / `SECURE FILES`
+
+Exploring post-quantum cryptographic algorithms and secure file protection through a desktop application.
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+**03**
+
+</td>
+<td>
+
+### SECUREURL
+
+`PYTHON` / `OBJECT-ORIENTED PROGRAMMING`
+
+A learning project exploring URL detection and foundational security-oriented file handling.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+<sub>05 / THE TOOLBOX</sub>
+
+# Tools of the trade.
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,mongodb,azure,linux,docker,kubernetes,git,github,vscode,figma&theme=dark" />
 
 <br/><br/>
 
-<img src="https://github-trophies.vercel.app/?username=Shahzal-Rehman&theme=darkhub&no-frame=true&no-bg=true&margin-w=8" />
+<sub>ALWAYS LEARNING. ALWAYS EXPERIMENTING.</sub>
 
 </div>
 
 ---
 
-## BEYOND THE CODE
+<div align="center">
 
-I don't believe a career is built only by learning technologies.
+<sub>06 / THE ACTIVITY</sub>
 
-It's also built by:
+# The work continues.
 
-- Showing up when nobody is watching.
-- Sharing knowledge instead of keeping it to yourself.
-- Learning from failures and experimenting with unfamiliar ideas.
-- Building meaningful connections across the technology ecosystem.
-- Creating opportunities for people who are just getting started.
+<br/>
 
-I'm always interested in conversations around cybersecurity, Microsoft technologies, community building, mentorship, and emerging technology.
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shahzal-Rehman&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=B7FF38&icon_color=B7FF38&text_color=F0EFE9" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahzal-Rehman&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=B7FF38&text_color=F0EFE9" />
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=Shahzal-Rehman&hide_border=true&background=0D0D0D&ring=B7FF38&fire=B7FF38&currStreakLabel=B7FF38&sideLabels=F0EFE9&dates=888888" />
+
+</div>
 
 ---
 
-## LET'S CONNECT
-
 <div align="center">
 
-**Have an idea, an opportunity, or simply a question?**
+<sub>07 / OPEN CONNECTIONS</sub>
 
-My inbox is open.
+# People make the difference.
+
+**Have an idea? Building something? Need a conversation?**
+
+I'm always open to meaningful connections, collaborations, mentorship, and conversations around technology.
+
+<br/>
 
 <a href="https://www.linkedin.com/in/shahzal">
-<img src="https://img.shields.io/badge/LinkedIn-Follow_My_Journey-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-B7FF38?style=for-the-badge&logo=linkedin&logoColor=101010&labelColor=B7FF38" />
 </a>
 
 <a href="mailto:shahzalrehman0302@gmail.com">
-<img src="https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Shahzal-Rehman">
-<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GET_IN_TOUCH-F0EFE9?style=for-the-badge&logo=gmail&logoColor=101010&labelColor=F0EFE9" />
 </a>
 
 <br/><br/>
 
-### "Don't just build a career. Build something that creates opportunities for others."
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=B7FF38" />
 
-**SHAHZAL REHMAN**
+<br/>
 
-*Cybersecurity | Microsoft Communities | Lifelong Learning*
+# SHZL<span style="color:#B7FF38;">.</span>
+
+<sub>BUILT ON CURIOSITY. DRIVEN BY PURPOSE.</sub>
+
+<br/><br/>
+
+<sub>© SHAHZAL REHMAN &nbsp; / &nbsp; 2026</sub>
 
 </div>
