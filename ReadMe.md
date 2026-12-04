@@ -24,10 +24,12 @@
 
 </div>
 
-## WHO AM I?
+<p align="left"> <img alt="Download Folio" style="max-height: 20px;" src="./img/Download Folio/Download Folio.png"> </p>
+<h1 align="center">
+  Bio
+</h1>
 
-👑 Security Advisors & MVP(XDR & SIEM) Program + WWL @ Microsoft
-```yaml
+## WHO AM I?
 ## THE MICROSOFT JOURNEY
 
 <div align="center">
@@ -89,35 +91,8 @@ My primary interests lie in understanding security from both technical and strat
 - AI and Post-Quantum Security
 
 ---
-```
-<p align="left"> <img alt="Download Folio" style="max-height: 20px;" src="./img/Download Folio/Download Folio.png"> </p>
-<h1 align="center">
-  Bio
-</h1>
 
-👋 Myself Shahzal Rehman — a young technologist on a mission to become a 𝐅𝐮𝐭𝐮𝐫𝐞 Chief Information Security Officer  (𝐂𝐈𝐒𝐎𝐬) @ 𝐌𝐲 𝐃𝐫𝐞𝐚𝐦 𝐂𝐨𝐦𝐩𝐚𝐧𝐲, and someone about shaping my own era.
-Today, I’m building things, mentoring learners, and working with global tech communities.
-But the journey didn’t start there.
-I did what most curious builders do.
-  <!--- Hardway --->  
-<h1 align="center">
-   Hard Way
-    </h2>
-I 𝐞𝐱𝐩𝐞𝐫𝐢𝐦𝐞𝐧𝐭𝐞𝐝.
-I 𝐟𝐚𝐢𝐥𝐞𝐝..
-I learned the 𝐡𝐚𝐫𝐝 𝐰𝐚𝐲.
-Late nights exploring security labs, experimenting with cloud platforms, and understanding threat protection slowly taught me something powerful:
-"𝐢𝐦𝐩𝐚𝐜𝐭 𝐢𝐬 𝐛𝐨𝐫𝐧 𝐟𝐫𝐨𝐦 𝐬𝐭𝐫𝐮𝐠𝐠𝐥𝐞."
-That realization changed everything.
-<!--- Education --->  
-<h1 align="center">
-    Education 
-    </h2>
-`Bachelor` in `Cyber Security (CB)` - Superior University
-![LinkedIn](https://img.shields.io/badge/🔗%20LinkedIn-shahzal-blue?logo=linkedin&style=for-the-badge)
-![Facebook](https://img.shields.io/badge/📘%20Facebook-shahzal.rehman.official-blue?style=for-the-badge&logo=facebook)
 
-</p>
 
 🏆 GitHub Trophies
 ![](https://github-trophies.vercel.app/?username=Shahzal-Rehman&theme=onedark)]
