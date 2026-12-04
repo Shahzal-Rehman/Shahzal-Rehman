@@ -94,8 +94,22 @@ My primary interests lie in understanding security from both technical and strat
 
 
 
-🏆 GitHub Trophies
-![](https://github-trophies.vercel.app/?username=Shahzal-Rehman&theme=onedark)]
+## GITHUB ACTIVITY
+
+<div align="center">
+
+
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Shahzal-Rehman&theme=transparent&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://github-trophies.vercel.app/?username=Shahzal-Rehman&theme=darkhub&no-frame=true&no-bg=true&margin-w=8" />
+
+</div>
+
 ---
 🧰 Toolbox
 <p align="left">
