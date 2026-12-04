@@ -22,32 +22,12 @@
   <img src="https://img.shields.io/badge/EMAIL-LET'S_TALK-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Shahzal-Rehman&style=flat-square&color=blueviolet&label=PROFILE+VIEWS"/>
-
 </div>
-
----
 
 ## WHO AM I?
 
-I'm **Shahzal Rehman**, a Cyber Security undergraduate, technology community builder, and Microsoft community leader.
-
-My journey started with curiosity about technology. Over time, that curiosity evolved into something bigger: contributing to global communities, mentoring aspiring technologists, exploring cybersecurity, and building things that challenge what I know.
-
-Today, my work revolves around three things:
-
-- **Cybersecurity:** Exploring enterprise security, threat protection, cloud security, and governance.
-- **Community:** Helping learners navigate technology, certifications, opportunities, and professional growth.
-- **Building:** Experimenting with software, AI, and security-focused projects.
-
-My long-term ambition?
-
-To grow into a **Chief Information Security Officer (CISO)** and help shape how organizations approach security, trust, and technology.
-
----
-
+👑 Security Advisors & MVP(XDR & SIEM) Program + WWL @ Microsoft
+```yaml
 ## THE MICROSOFT JOURNEY
 
 <div align="center">
@@ -109,113 +89,59 @@ My primary interests lie in understanding security from both technical and strat
 - AI and Post-Quantum Security
 
 ---
+```
+<p align="left"> <img alt="Download Folio" style="max-height: 20px;" src="./img/Download Folio/Download Folio.png"> </p>
+<h1 align="center">
+  Bio
+</h1>
 
-## THINGS I'M BUILDING
+👋 Myself Shahzal Rehman — a young technologist on a mission to become a 𝐅𝐮𝐭𝐮𝐫𝐞 Chief Information Security Officer  (𝐂𝐈𝐒𝐎𝐬) @ 𝐌𝐲 𝐃𝐫𝐞𝐚𝐦 𝐂𝐨𝐦𝐩𝐚𝐧𝐲, and someone about shaping my own era.
+Today, I’m building things, mentoring learners, and working with global tech communities.
+But the journey didn’t start there.
+I did what most curious builders do.
+  <!--- Hardway --->  
+<h1 align="center">
+   Hard Way
+    </h2>
+I 𝐞𝐱𝐩𝐞𝐫𝐢𝐦𝐞𝐧𝐭𝐞𝐝.
+I 𝐟𝐚𝐢𝐥𝐞𝐝..
+I learned the 𝐡𝐚𝐫𝐝 𝐰𝐚𝐲.
+Late nights exploring security labs, experimenting with cloud platforms, and understanding threat protection slowly taught me something powerful:
+"𝐢𝐦𝐩𝐚𝐜𝐭 𝐢𝐬 𝐛𝐨𝐫𝐧 𝐟𝐫𝐨𝐦 𝐬𝐭𝐫𝐮𝐠𝐠𝐥𝐞."
+That realization changed everything.
+<!--- Education --->  
+<h1 align="center">
+    Education 
+    </h2>
+`Bachelor` in `Cyber Security (CB)` - Superior University
+![LinkedIn](https://img.shields.io/badge/🔗%20LinkedIn-shahzal-blue?logo=linkedin&style=for-the-badge)
+![Facebook](https://img.shields.io/badge/📘%20Facebook-shahzal.rehman.official-blue?style=for-the-badge&logo=facebook)
 
-I enjoy experimenting with ideas that combine software engineering, security, and emerging technology.
+</p>
 
-### Selected Explorations
-
-**01 — Project NAIRA**
-
-An exploration into local AI models, fine-tuning, model identity, and running language models on consumer hardware.
-
-**02 — Quantum Vault Ultimate**
-
-A post-quantum cryptography project exploring modern cryptographic algorithms and secure file protection.
-
-**03 — SecureURL**
-
-A Python OOP-based project focused on URL detection and basic security-oriented file handling.
-
-*These are ongoing explorations and learning projects, not claims of production deployment.*
-
+🏆 GitHub Trophies
+![](https://github-trophies.vercel.app/?username=Shahzal-Rehman&theme=onedark)]
+---
+🧰 Toolbox
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,mongodb,python,azure,github,figma,vscode,linux" />
+</p>
 ---
 
-## TECHNOLOGY STACK
-
-### Languages & Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs"/>
+📣 Let's Connect!
+📩 And if you’re reading this — I’m here for you.
+→ 𝐃𝐌 me for collaborations or mentorship
+→ Follow for cybersecurity, cloud, and certification insights
+Because honestly,
+you 𝐝𝐨𝐧’𝐭 have to 𝐥𝐞𝐚𝐫𝐧 everything the 𝐡𝐚𝐫𝐝 𝐰𝐚𝐲.
+<p align="center"> 
+  <!-- <a href=""><img src="https://img.icons8.com/bubbles/50/000000/web.png" alt="Website"/></a> -->
+	<a href="mailto:shahzalrehman0302@gmail.com"><img src="https://img.icons8.com/bubbles/50/000000/gmail.png" title='Gmail' alt="Gmail"/></a>
+	<a href="https://github.com/shahzal-rehman"><img src="https://img.icons8.com/bubbles/50/000000/github.png" title='GitHub' alt="GitHub"/></a>
+	<a href="https://www.linkedin.com/in/shahzal"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" title='LinkedIn' alt="LinkedIn"/></a>
+	<!--<a href="https://youtube.com/@shahzalrehman"><img src="https://img.icons8.com/bubbles/50/000000/youtube.png" alt="Youtube"/></a> -->
 </p>
-
-### Cloud, Security & Infrastructure
-
-<p>
-<img src="https://skillicons.dev/icons?i=azure,linux,docker,kubernetes,git,github"/>
-</p>
-
-### Tools & Environment
-
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,figma,mongodb,postman"/>
-</p>
-
 ---
-
-## GITHUB ACTIVITY
-
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shahzal-Rehman&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahzal-Rehman&layout=compact&theme=transparent&hide_border=true" />
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Shahzal-Rehman&theme=transparent&hide_border=true" />
-
-<br/><br/>
-
-<img src="https://github-trophies.vercel.app/?username=Shahzal-Rehman&theme=darkhub&no-frame=true&no-bg=true&margin-w=8" />
-
-</div>
-
----
-
-## BEYOND THE CODE
-
-I don't believe a career is built only by learning technologies.
-
-It's also built by:
-
-- Showing up when nobody is watching.
-- Sharing knowledge instead of keeping it to yourself.
-- Learning from failures and experimenting with unfamiliar ideas.
-- Building meaningful connections across the technology ecosystem.
-- Creating opportunities for people who are just getting started.
-
-I'm always interested in conversations around cybersecurity, Microsoft technologies, community building, mentorship, and emerging technology.
-
----
-
-## LET'S CONNECT
-
-<div align="center">
-
-**Have an idea, an opportunity, or simply a question?**
-
-My inbox is open.
-
-<a href="https://www.linkedin.com/in/shahzal">
-<img src="https://img.shields.io/badge/LinkedIn-Follow_My_Journey-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:shahzalrehman0302@gmail.com">
-<img src="https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Shahzal-Rehman">
-<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<br/><br/>
-
-### "Don't just build a career. Build something that creates opportunities for others."
-
-**SHAHZAL REHMAN**
-
-*Cybersecurity | Microsoft Communities | Lifelong Learning*
-
+Made with ❤️ by Shahzal-Rehman | Powered by ⚙️ Futuristic Vision
 </div>
